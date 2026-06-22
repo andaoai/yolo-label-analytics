@@ -1,0 +1,16 @@
+{
+  "name": "yolo-label-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker for YOLO Labeling extension usage stats",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241106.0",
+    "typescript": "^5.8.2",
+    "wrangler": "^3.90.0"
+  }
+}

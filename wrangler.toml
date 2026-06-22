@@ -1,0 +1,10 @@
+name = "yolo-label-analytics"
+main = "src/worker.ts"
+compatibility_date = "2024-11-01"
+
+# KV namespace 绑定。
+# 部署前先运行下面命令创建 namespace，并把返回的 id 填到这里：
+#   wrangler kv namespace create BEATS
+[[kv_namespaces]]
+binding = "BEATS"
+id = "a09dd42e28634f629a7a350add9c03ba"
